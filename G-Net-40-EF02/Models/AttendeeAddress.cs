@@ -6,7 +6,6 @@ namespace G_Net_40_EF02.Models
 {
     public class AttendeeAddress
     {
-        public int AttendeeAddressId { get; set; }
 
         public string Street {  get; set; }
 
